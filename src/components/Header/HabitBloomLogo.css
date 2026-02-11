@@ -1,0 +1,31 @@
+.habit-bloom-logo {
+    font-family: 'Dancing Script', cursive; 
+    font-size: 36px;
+    font-weight: 700;
+    display: flex; 
+    align-items: flex-end;
+    padding-top: 15px; 
+}
+
+.habit-with-icon {
+    position: relative; 
+    display: flex; 
+    align-items: flex-end; 
+    margin-right: 5px; 
+}
+
+.logo-icon {
+    position: absolute; 
+    width: 40px; 
+    height: auto;
+    top: -8px;  
+    left: 42px;  
+}
+
+.logo-part-habit {
+    color: #f7a4b8;
+}
+
+.logo-part-bloom {
+    color: #8cc63f;
+}
